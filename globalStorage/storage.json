@@ -1,0 +1,83 @@
+{
+    "telemetry.machineId": "e7cdcee8ed883712e21c810bb869449485e9d8829f60089e8b8aece9ed0bac76",
+    "telemetry.sqmId": "{DA5B66DF-1CB2-4D18-B827-5C4DB7798608}",
+    "telemetry.devDeviceId": "b1ef807f-88ea-4d3a-b33a-ef3726de24f4",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///c%3A/Users/chris/AppData/Roaming/Code/User"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 42,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///c%3A/Users/chris/.vscode": "__default__profile__",
+            "file:///c%3A/Users/chris/AppData/Roaming/Code/User": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#1f1f1f",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#1f1f1f",
+            "editorBackground": "#1f1f1f",
+            "titleBarBackground": "#181818",
+            "titleBarBorder": "#2b2b2b",
+            "activityBarBackground": "#181818",
+            "activityBarBorder": "#2b2b2b",
+            "sideBarBackground": "#181818",
+            "sideBarBorder": "#2b2b2b",
+            "statusBarBackground": "#181818",
+            "statusBarBorder": "#2b2b2b",
+            "statusBarNoFolderBackground": "#1f1f1f"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 300,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///c%3A/Users/chris/AppData/Roaming/Code/User",
+            "backupPath": "C:\\Users\\chris\\AppData\\Roaming\\Code\\Backups\\7393247e8ac133a2d28ca4f5b88d9d59",
+            "uiState": {
+                "mode": 0,
+                "x": 680,
+                "y": 320,
+                "width": 1200,
+                "height": 800,
+                "zoomLevel": 1
+            }
+        },
+        "openedWindows": []
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 300,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "411738236001cbcfd2a866e15f354cda": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "6279bad64b1c4f5bc32ca35dff9ec875": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    }
+}

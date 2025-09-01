@@ -1,0 +1,24 @@
+{
+  "environment": {
+    "executable": "C:\\Users\\chris\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "prefix": "C:\\Users\\chris\\AppData\\Local\\Programs\\Python\\Python313",
+    "version": "3.13.6.final.0",
+    "is64Bit": true,
+    "symlinks": [
+      "C:\\Users\\chris\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+    ]
+  },
+  "symlinks": [
+    [
+      "C:\\Users\\chris\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      {
+        "secs_since_epoch": 1754511306,
+        "nanos_since_epoch": 0
+      },
+      {
+        "secs_since_epoch": 1754511306,
+        "nanos_since_epoch": 0
+      }
+    ]
+  ]
+}
