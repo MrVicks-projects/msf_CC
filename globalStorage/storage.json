@@ -9,15 +9,46 @@
                 "folderUri": "file:///c%3A/Users/chris/AppData/Roaming/Code/User"
             }
         ],
-        "emptyWindows": []
+        "emptyWindows": [
+            {
+                "backupFolder": "1757865034545",
+                "remoteAuthority": "ssh-remote+192.168.68.59"
+            },
+            {
+                "backupFolder": "1757866910668",
+                "remoteAuthority": "ssh-remote+192.168.68.59"
+            },
+            {
+                "backupFolder": "1757867112585",
+                "remoteAuthority": "ssh-remote+192.168.68.59"
+            },
+            {
+                "backupFolder": "1757867516623",
+                "remoteAuthority": "ssh-remote+192.168.68.59"
+            },
+            {
+                "backupFolder": "1757867718174"
+            },
+            {
+                "backupFolder": "1757867743192",
+                "remoteAuthority": "ssh-remote+192.168.68.59"
+            }
+        ]
     },
-    "windowControlHeight": 42,
+    "windowControlHeight": 35,
     "profileAssociations": {
         "workspaces": {
             "file:///c%3A/Users/chris/.vscode": "__default__profile__",
             "file:///c%3A/Users/chris/AppData/Roaming/Code/User": "__default__profile__"
         },
-        "emptyWindows": {}
+        "emptyWindows": {
+            "1757865034545": "__default__profile__",
+            "1757866910668": "__default__profile__",
+            "1757867112585": "__default__profile__",
+            "1757867516623": "__default__profile__",
+            "1757867718174": "__default__profile__",
+            "1757867743192": "__default__profile__"
+        }
     },
     "theme": "vs-dark",
     "themeBackground": "#1f1f1f",
@@ -43,7 +74,7 @@
             "editorPartMinWidth": 220,
             "titleBarHeight": 35,
             "activityBarWidth": 48,
-            "sideBarWidth": 300,
+            "sideBarWidth": 0,
             "auxiliaryBarWidth": 0,
             "statusBarHeight": 22,
             "windowBorder": false
@@ -55,8 +86,8 @@
             "backupPath": "C:\\Users\\chris\\AppData\\Roaming\\Code\\Backups\\7393247e8ac133a2d28ca4f5b88d9d59",
             "uiState": {
                 "mode": 0,
-                "x": 680,
-                "y": 320,
+                "x": 436,
+                "y": 221,
                 "width": 1200,
                 "height": 800,
                 "zoomLevel": 1
